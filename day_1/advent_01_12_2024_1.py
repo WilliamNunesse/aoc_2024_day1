@@ -8,7 +8,7 @@ total_distance = 0
 first_list = []
 second_list = []
 
-with open('input.txt', 'r') as f:
+with open('../input.txt', 'r') as f:
     for line in f:
         values = line.split("   ")
         first_list.append(int(values[0]))
