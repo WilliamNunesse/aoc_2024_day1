@@ -11,7 +11,7 @@ total_distance = 0
 first_list = []
 second_list = []
 
-with open('../input.txt', 'r') as f:
+with open('input.txt', 'r') as f:
     for line in f:
         values = line.split("   ")
         first_list.append(int(values[0]))
@@ -19,7 +19,6 @@ with open('../input.txt', 'r') as f:
 f.close()
 
 second_list_count = Counter(second_list)
-print(second_list_count[77689])
 
 similarity_score = 0
 for v in first_list:
