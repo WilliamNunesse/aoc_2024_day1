@@ -21,8 +21,7 @@ second_list.sort()
 i = 0
 for v in first_list:
     distance = abs(v - second_list[i])
-    print(distance)
     total_distance += distance
-    print(total_distance)
     i += 1
-    
+
+print(total_distance)

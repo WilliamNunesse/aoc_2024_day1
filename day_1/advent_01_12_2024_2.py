@@ -25,7 +25,5 @@ similarity_score = 0
 for v in first_list:
     if(pd.notnull(second_list_count[v])):
         similarity_score += second_list_count[v] * int(v)
-    print(similarity_score)
-    
-    
 
+print(similarity_score)
